@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Kurale&display=swap');
+
+* {
+    box-sizing: border-box;
+        cursor: url("img/cursor.png"), auto;
+}
+
+p,
+body {
+    margin: 0;
+    font-family: "Kurale", serif;
+}
+
+.header{ 
+    width: 100%;
+    height: 300px;
+    background: url("img/fon.jpg") center/cover no-repeat;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+
+    h1{
+        text-shadow: 2px 2px 13px #000;
+        user-select: none;
+    }
+}
