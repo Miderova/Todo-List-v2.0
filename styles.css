@@ -7,7 +7,7 @@
 
 p,
 body {
-    background-color: crimson;
+    background: url("img/fon\(full\).png") center;
     margin: 0;
     font-family: "Kurale", serif;
 }
@@ -15,12 +15,12 @@ body {
 .header {
     width: 100%;
     height: 300px;
-    background: url("img/fon.jpg") center/cover no-repeat;
     color: white;
     display: flex;
     justify-content: center;
     align-items: center;
     font-size: 32px;
+
 
     h1 {
         text-shadow: 2px 2px 13px #000;
@@ -32,18 +32,20 @@ body {
     width: 100%;
     max-width: 600px;
     height: 50px;
-    margin: 30 auto;
+    margin: 30px auto;
     padding: 0 10px;
     display: flex;
     justify-content: flex-start;
     align-items: stretch;
     gap: 10px;
+}
 
-    .add-todo-btn {
-        font-size: 20px;
-        flex: grow;
-        user-select: none;
-    }
+.add-todo-btn {
+    font-size: 20px;
+    border-radius: 20px;
+    border: none;
+    user-select: none;
+    width: 150px;
 }
 
 .search-input-container {
@@ -64,17 +66,21 @@ body {
     border: none;
     font-size: 24px;
     flex-grow: 3;
+    border-radius: 20px;
+    padding-left: 20px;
 }
 
 .todo-list-container {
     width: 100%;
     max-width: 580px;
-    margin: 0 auto 30px;
+    margin: 10px auto 30px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: stretch;
     gap: 15px;
+    color: white;
+
 
     .todo {
         height: 60px;
@@ -83,12 +89,12 @@ body {
         justify-content: flex-start;
         align-items: center;
         gap: 10px;
-        background-color: aquamarine;
+        background-color: #50589C;
         box-shadow: 0 0 15px 3px black;
     }
 
     .todo-checkbox {
-        accent-color: green;
+        accent-color: #BF092F;
         width: 25px;
         height: 25px;
     }
@@ -102,11 +108,13 @@ body {
 
         .todo-text {
             margin: 0 0 3px 0;
+            background: none;
+            border-radius: 40px;
         }
 
         .todo-creation-date {
-            font-size: 12px;
-            font-style: italic;
+            font-size: 16px;
+            font-style: normal;
         }
     }
 
@@ -115,7 +123,7 @@ body {
         border: none;
         color: white;
         padding: 5px 10px;
-        background-color: rgb(51, 255, 0);
+        background-color: #BF092F;
         cursor: pointer;
 
         &:disabled {
@@ -125,10 +133,49 @@ body {
     }
 
     .todo:has(.todo-checkbox:checked) {
-        background-color: rgb(184, 241, 184);
+        background-color:#818cf3;
     }
 
     .todo-checkbox:checked~.todo-info {
         text-decoration: line-through;
+
     }
+}
+
+@media(max-width: 620px){
+.add-input-container
+ {
+    max-width: 450px;
+}
+.search-todo-input{
+    margin: 0 auto;
+    max-width: 450px;
+}
+.todo{
+    margin: 0 auto;
+    width: 400px;
+}
+}
+
+@media(max-width: 480px){
+    body{
+            background: url("img/fon\(full\).png") center no-repeat;
+    }
+.add-input-container
+ {
+    max-width: 450px;
+}
+.search-todo-input{
+    margin: 0 auto;
+    max-width: 350px;
+}
+.todo{
+    margin: 0 auto;
+    width: 300px;
+}
+.add-todo-btn{
+    height: 70px;
+    padding: 20px;
+    font-size: 16px;
+}
 }
